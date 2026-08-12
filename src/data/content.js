@@ -78,9 +78,13 @@ export const projects = [
     period: "Aug 2026",
     accent: "mint",
     status: "shipped",
+    award:
+      "Runner-up — Agentic Commerce Hackathon, Senso “Agent Commerce Discovery & Trust” track",
+    awardLink: "https://agentic-commerce.devfolio.co/projects?show_winners=true",
     description:
       "Say what you want and what you'll pay, approve once with a passkey, and close the laptop. Capia compiles your words into a typed purchase rule, watches live merchant catalogues over Shopify's UCP, and buys the moment your conditions fire — inside a spend cap enforced by the Visa network rather than by application code.",
     highlights: [
+      "Runner-up in the Senso track at the Agentic Commerce Hackathon — 3,500 applicants, 400 selected, 160+ submissions in 48 hours",
       "Passkey-approved payment mandates: network-enforced caps, single-use Visa credentials, no reusable card number held",
       "Capability-scoped agent authority — the tools to raise a limit or approve spend simply do not exist",
       "Four surfaces on one core: web chat, voice, WhatsApp, and an MCP server over streamable HTTP",
@@ -214,6 +218,13 @@ export const skills = [
 ];
 
 export const achievements = [
+  {
+    title: "Runner-up — Agentic Commerce Hackathon",
+    detail:
+      "Capia placed runner-up in the Senso “Agent Commerce Discovery & Trust” track, out of 160+ submissions from 400 teams selected from 3,500 applicants over 48 hours. Awarded $2.5K in Senso credits.",
+    tag: "Aug 2026",
+    link: "https://agentic-commerce.devfolio.co/projects?show_winners=true",
+  },
   {
     title: "LeetCode peak rating 2140",
     detail: "Top 1.46% globally. 1812 on CodeChef, 1529 on Codeforces (handle: bhatte).",

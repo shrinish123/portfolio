@@ -37,6 +37,20 @@ export default function Projects() {
                 </span>
               </div>
 
+              {p.award &&
+                (p.awardLink ? (
+                  <a
+                    className="proj__award"
+                    href={p.awardLink}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    🏆 {p.award}
+                  </a>
+                ) : (
+                  <div className="proj__award">🏆 {p.award}</div>
+                ))}
+
               <p className="proj__desc">{p.description}</p>
 
               <ul className="proj__highlights">

@@ -1101,6 +1101,28 @@ ul {
   background: rgba(61, 245, 176, 0.07);
 }
 
+.proj__award {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.45;
+  color: var(--amber);
+  border: 1px solid rgba(255, 191, 92, 0.32);
+  background: rgba(255, 191, 92, 0.07);
+  border-radius: 999px;
+  padding: 5px 12px;
+  margin-bottom: 14px;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+a.proj__award:hover {
+  border-color: rgba(255, 191, 92, 0.6);
+  background: rgba(255, 191, 92, 0.14);
+}
+
 .proj__desc {
   color: var(--text-dim);
   font-size: 0.94rem;

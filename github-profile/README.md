@@ -6,7 +6,7 @@ I like problems where distributed systems and LLMs meet: agents that call real t
 
 ## 🔭 What I'm building
 
-- **[Capia](https://github.com/shrinish123/capia)** ([live](https://capia-ai.netlify.app) · [demo](https://www.youtube.com/watch?v=b5rb05fCCHs)) — autonomous agentic commerce. Describe a purchase in your own words; it compiles into a typed rule, watches live merchant catalogues over Shopify UCP, and buys when your conditions fire — inside a spend cap enforced by the Visa network via passkey-approved mandates, not by an `if` statement. The agent deliberately has no tool to raise a limit or approve spend. Four surfaces: web chat, voice, WhatsApp, and an MCP server over streamable HTTP. FastAPI + Postgres + Next.js, 286 passing tests.
+- **[Capia](https://github.com/shrinish123/capia)** ([live](https://capia-ai.netlify.app) · [demo](https://www.youtube.com/watch?v=b5rb05fCCHs)) — autonomous agentic commerce. Describe a purchase in your own words; it compiles into a typed rule, watches live merchant catalogues over Shopify UCP, and buys when your conditions fire — inside a spend cap enforced by the Visa network via passkey-approved mandates, not by an `if` statement. The agent deliberately has no tool to raise a limit or approve spend. Four surfaces: web chat, voice, WhatsApp, and an MCP server over streamable HTTP. FastAPI + Postgres + Next.js, 286 passing tests. 🏆 [Runner-up](https://agentic-commerce.devfolio.co/projects?show_winners=true) in the Senso *Agent Commerce Discovery & Trust* track at the Agentic Commerce Hackathon — 160+ submissions from 400 teams selected out of 3,500 applicants.
 - **[AgentCI](https://github.com/shrinish123/agentci)** — CI/CD & eval platform for AI agents. Eval suites fan out across a model × parameter matrix, get scored by a two-stage LLM-as-judge, and produce baseline diffs, flakiness scores, and a pass/warn/fail CI gate. FastAPI control plane (REST + WebSocket + MCP server), Kafka workers, Postgres + ClickHouse.
 - **[Fivo](https://github.com/shrinish123/fivo)** ([live](https://fivoai.netlify.app)) — voice-first personal-finance agent. Tool-calling agent that manages accounts, transactions, and budgets from speech, backed by a RAG pipeline on pgvector with Voyage AI embeddings. Async FastAPI, SQLAlchemy 2, Redis, Celery.
 
@@ -24,6 +24,7 @@ I like problems where distributed systems and LLMs meet: agents that call real t
 
 ## 🏆 Elsewhere
 
+- 🏆 **Runner-up**, [Agentic Commerce Hackathon](https://agentic-commerce.devfolio.co/projects?show_winners=true) — Senso *Agent Commerce Discovery & Trust* track, for **Capia**
 - **LeetCode 2140** (top 1.46%) · Codeforces 1529 · CodeChef 1812 — handle: `bhatte`
 - Global rank **865** in Google Kick Start Round H 2022 · rank 1531 in Meta Hacker Cup Round 2
 - 🥇 **Gold**, Inter-IIT Tech Meet 10.0 — large-scale system design (Mercari)
