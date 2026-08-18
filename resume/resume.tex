@@ -134,25 +134,31 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
+      {\textbf{Bawarchi --- Household Food Agent on WhatsApp} $|$ \emph{TypeScript, MCP, OpenAI, WhatsApp, Postgres} $|$ \href{https://github.com/shrinish123/swagarchi}{Github}}{August 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built for the \textbf{Swiggy Builders Club} against \textbf{production MCP}: an Instagram cooking reel becomes a \textbf{priced Instamart basket} --- recipe read from the caption, pantry subtracted, items priced concurrently --- plus \textbf{cook-vs-order arbitrage}. The model has \textbf{no tool that spends money}: placement sits behind a \textbf{single-use confirmation token}, not a prompt rule.}
+        \resumeItem{Shipped \textbf{two OSS packages} the program needs and Swiggy does not provide (a \textbf{mock} of the MCP servers, a \textbf{conformance harness} diffing it against production), surfacing \textbf{10 reproducible production bugs}. \textbf{566 tests}, deployed.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+    \resumeProjectHeading
       {\textbf{Capia --- Autonomous Agentic Commerce} $|$ \emph{Python, FastAPI, Postgres, Next.js, MCP, WebAuthn} $|$ \href{https://capia-ai.netlify.app}{Live} $|$ \href{https://github.com/shrinish123/capia}{Github}}{August 2026}
       \resumeItemListStart
-        \resumeItem{\href{https://agentic-commerce.devfolio.co/projects?show_winners=true}{\textbf{\underline{Runner-up}}}, \textbf{Agentic Commerce Hackathon} (Senso track, \textbf{160+ submissions}). Natural language compiles into a \textbf{typed purchase rule}; a watcher polls live merchant catalogues over \textbf{Shopify UCP} and buys unattended when price or stock conditions fire.}
-        \resumeItem{Spend caps enforced by the \textbf{Visa network} through passkey-approved mandates rather than application code, with \textbf{capability-scoped agent authority} --- no tool to raise a limit exists. Four surfaces (web, voice, \textbf{WhatsApp}, \textbf{MCP server}) on \textbf{FastAPI + Postgres}; \textbf{286 tests}.}
+        \resumeItem{\href{https://agentic-commerce.devfolio.co/projects?show_winners=true}{\textbf{\underline{Runner-up}}}, \textbf{Agentic Commerce Hackathon} (Senso track, \textbf{160+ submissions}). Natural language compiles to a \textbf{typed purchase rule}; a watcher polls live catalogues over \textbf{Shopify UCP} and buys unattended when conditions fire. Spend caps enforced by the \textbf{Visa network} through passkey-approved mandates rather than application code --- \textbf{no tool to raise a limit exists}. \textbf{286 tests}.}
       \resumeItemListEnd
       \vspace{-13pt}
 
     \resumeProjectHeading
       {\textbf{AgentCI --- CI/CD \& Evals for AI Agents} $|$ \emph{Python, FastAPI, Kafka, ClickHouse, MCP} $|$ \href{https://github.com/shrinish123/agentci}{Github}}{July 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Building a \textbf{regression-testing and eval pipeline for AI agents}: eval suites fan out across a model $\times$ parameter matrix, scored by a \textbf{two-stage LLM-as-judge}, with baseline diffs, \textbf{flakiness scoring}, and a pass/warn/fail \textbf{CI gate}.}
-        \resumeItem{Designed the distributed backbone --- \textbf{FastAPI control plane} (REST, WebSocket, \textbf{MCP server}), \textbf{Kafka} workers with DLQ, \textbf{Postgres} OLTP + \textbf{ClickHouse} analytics --- with per-provider \textbf{rate limiting} and per-run \textbf{cost budgets}.}
+        \resumeItem{\textbf{Regression testing for AI agents}: eval suites fan out across a model $\times$ parameter matrix, scored by a \textbf{two-stage LLM-as-judge}, landing as baseline diffs with \textbf{flakiness scoring} behind a pass/warn/fail \textbf{CI gate}. \textbf{FastAPI} control plane (REST, WebSocket, \textbf{MCP}), \textbf{Kafka} workers with DLQ, \textbf{Postgres} + \textbf{ClickHouse}.}
       \resumeItemListEnd
       \vspace{-13pt}
 
     \resumeProjectHeading
       {\textbf{Fivo --- Voice-First Finance Agent} $|$ \emph{Python, FastAPI, Postgres (pgvector), Redis, Celery, Docker} $|$ \href{https://github.com/shrinish123/fivo}{Github}}{May 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Built the backend for a voice-first finance product --- \textbf{async FastAPI + SQLAlchemy 2}, JWT auth, \textbf{Redis, Celery, MinIO/S3}, Dockerized --- with a \textbf{tool-calling voice agent} that runs account, transaction, and budget operations from speech, backed by a \textbf{RAG pipeline} over \textbf{pgvector}.}
+        \resumeItem{Backend for a voice-first finance product: a \textbf{tool-calling voice agent} running account, transaction and budget operations from speech, over a \textbf{RAG pipeline} on \textbf{pgvector}. \textbf{Async FastAPI + SQLAlchemy 2}, Redis, Celery, Dockerized.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -163,9 +169,7 @@
   \resumeItemListStart
     \resumeItem{Won \textbf{Gold} at \textbf{Inter-IIT Tech Meet 10.0} (Mercari large-scale system design) for a cloud-native microservices architecture for a Healthcare Management System; \textbf{Best Feature Prize} at the IIT Kharagpur Website Hackathon among 30+ teams.}
     \vspace{-4pt}
-    \resumeItem{Maximum rating of \textbf{2140} (top 1.46\%) on \textbf{LeetCode}, 1812 on CodeChef, 1529 on Codeforces \emph{(handle: bhatte)}.}
-    \vspace{-4pt}
-    \resumeItem{Global rank \textbf{865} and \textbf{1440} in \textbf{Google Kick Start} Round H / Round B 2022; rank \textbf{1531} in \textbf{Meta Hacker Cup} Round 2 (T-shirt awarded to top 2000).}
+    \resumeItem{Maximum rating of \textbf{2140} (top 1.46\%) on \textbf{LeetCode}, 1812 on CodeChef, 1529 on Codeforces \emph{(handle: bhatte)}; global rank \textbf{865} in \textbf{Google Kick Start} and \textbf{1531} in \textbf{Meta Hacker Cup} Round 2.}
     \vspace{-4pt}
     \resumeItem{\textbf{Open source:} mentored 10+ \textbf{KOSS} students (2021 \& 2022) on projects like Mumble and letsUpsolve; contributed issues and PRs to \textbf{Rocket.Chat}.}
   \resumeItemListEnd

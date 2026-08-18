@@ -73,6 +73,28 @@ export const experience = [
 
 export const projects = [
   {
+    name: "Bawarchi",
+    blurb: "A household food agent on WhatsApp",
+    period: "Aug 2026 — Present",
+    accent: "mint",
+    status: "building",
+    description:
+      "Send it a cooking reel and it reads the recipe out of the caption, subtracts what your kitchen already has, prices the rest on Swiggy Instamart, and tells you whether cooking actually beats ordering the same dish — then hands you back to Swiggy to pay. Built on Swiggy's MCP servers against production, for the Swiggy Builders Club.",
+    highlights: [
+      "Instagram reel → priced grocery basket in under a minute, against live Swiggy",
+      "Cook-vs-order arbitrage: the decision that spans Food and Instamart and belongs to neither app",
+      "The model has no tool that spends money — placement sits behind a single-use confirmation token and a runtime denylist, not a prompt instruction",
+      "Grounding checks that refuse to send an invented restaurant, price, or an order that was never placed — each written after the failure it prevents reached a real user",
+      "Two OSS packages other builders need: a local mock of the Swiggy MCP servers, and a conformance harness that diffs it against production",
+      "Ten reproducible bugs found in Swiggy's production API and reported with fixtures — including a tool returning menu-item ids where restaurant ids belong",
+      "566 tests, TypeScript strict, deployed and running on real orders",
+    ],
+    stack: ["TypeScript", "MCP", "OpenAI", "WhatsApp", "Drizzle", "Postgres"],
+    links: {
+      github: "https://github.com/shrinish123/swagarchi",
+    },
+  },
+  {
     name: "Capia",
     blurb: "Autonomous agentic commerce",
     period: "Aug 2026",
