@@ -51,7 +51,10 @@ export default function About() {
               <div className="edu__meta">
                 {education.degree}
                 <br />
-                {education.period} · <span className="edu__score">{education.score}</span>
+                {education.period}
+                {education.score && (
+                  <> · <span className="edu__score">{education.score}</span></>
+                )}
               </div>
             </div>
 

@@ -51,22 +51,12 @@ export const experience = [
     period: "Apr 2024 — Present",
     stack: ["C++", "Go", "Python", "Kafka", "AWS Lambda", "Redis", "MySQL", "Docker"],
     points: [
-      "Engineered a high-performance Visual Engine in C++ (with Python + AWS Lambda + Docker) running smart image-comparison algorithms at scale — lifted product revenue by 20%.",
-      "Built a layout-comparison algorithm that renders visual diffs, and wired it across Go, JS and Python microservices over Kafka and Lambda.",
-      "Designed a scheduler microservice that manages cron-driven web scans, backed by MySQL with Kafka for event-driven fan-out.",
-      "Shipped CRUD APIs in Go, killed race conditions, and optimized SQL queries for a 40% performance improvement.",
+      "Engineered a high-performance Visual Engine from scratch in C++ (with Python, AWS Lambda and Docker): smart-comparison algorithms that suppress rendering noise and false positives, plus a layout-diff renderer wired across Go, JS and Python microservices over Kafka. Lifted product revenue by 20%.",
+      "Built the Go scheduler microservice for web scans, event-driven over MySQL and Kafka; fixed race conditions and optimized SQL queries for a 40% performance improvement.",
+      "Owned a new web performance scanning product end to end: 20,000-URL scans split across 100 parallel machines, with one scan per run even when all 100 start together, on a scheduler refactored so two products share one platform.",
+      "Designed its scale-up: content-addressed S3 payloads, MySQL indexes (640 ms → 18 ms), streamed uploads (21 MB → 35 KB); a 100-concurrent-request harness exposed InnoDB deadlocks and drove a deadlock-free redesign.",
       "Built a multi-baseline screenshot comparison subsystem: variation schema, Redis-coordinated parallel fan-out over goroutines, deterministic best-match resolution — exposed through dashboard and public APIs.",
       "Added network-log capture to KaneAI real-device sessions by embedding a MITM proxy into the HyperExecute VM flow, feeding full HTTP traffic into AI-driven test authoring.",
-    ],
-  },
-  {
-    company: "TCG Digital",
-    role: "SDE Intern",
-    period: "May 2023 — Jul 2023",
-    stack: ["React", "Node.js", "PostgreSQL", "Docker"],
-    points: [
-      "Built a web app that generates source code and Dockerfiles for full CRUD applications from user-supplied specs.",
-      "Added CSV-driven seeding so generated apps boot pre-populated with real data.",
     ],
   },
 ];
@@ -307,7 +297,6 @@ export const education = {
   school: "Indian Institute of Technology, Kharagpur",
   degree: "Dual Degree (B.Tech + M.Tech), Civil Engineering",
   period: "2019 — 2024",
-  score: "8.16 / 10 CGPA",
 };
 
 // Scrolling marquee under the hero.
