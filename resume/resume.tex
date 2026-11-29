@@ -95,7 +95,7 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {Indian Institute of Technology, Kharagpur (IIT Kharagpur)}{2019 - 2024}
-      {Dual Degree (B.Tech + M.Tech) in Civil Engineering}{8.16/10 CGPA}
+      {Dual Degree (B.Tech + M.Tech) in Civil Engineering}{}
   \resumeSubHeadingListEnd
 \vspace{-10pt}
 
@@ -108,21 +108,15 @@
       \resumeItemListStart
         \resumeItem{Engineered a high-performance \textbf{Visual Engine} from scratch in \textbf{C++ with OOPs} (Python, AWS Lambda, Docker) --- \textbf{smart-comparison algorithms} that suppress rendering noise and false positives, plus a layout-diff renderer wired across \textbf{Go, JS, and Python} microservices over \textbf{Kafka} --- boosting product revenue by \textbf{20\%}.}
         \vspace{1pt}
-        \resumeItem{Engineered and developed a \textbf{robust scheduler microservice} to manage and schedule web scans using cron jobs efficiently, integrating with MySQL and Kafka for \textbf{event-driven communication}.}
+        \resumeItem{Built the \textbf{Go scheduler microservice} for web scans, event-driven over \textbf{MySQL and Kafka}; fixed \textbf{race conditions} and \textbf{optimized SQL queries}, improving performance by \textbf{40\%}.}
         \vspace{1pt}
-        \resumeItem{Built CRUD APIs in Go microservices to support comparison techniques, resolved multiple customer issues, addressed \textbf{race conditions}, and \textbf{optimized SQL queries} to improve performance by \textbf{40\%}.}
+        \resumeItem{Owned a new \textbf{web performance scanning product} end to end: \textbf{20,000-URL} scans split across \textbf{100 parallel machines}, with \textbf{one scan per run} even when all 100 start together, on a scheduler refactored so \textbf{two products share one platform}.}
+        \vspace{1pt}
+        \resumeItem{Designed its scale-up: \textbf{content-addressed S3} payloads, MySQL indexes (\textbf{640 ms $\rightarrow$ 18 ms}), streamed uploads (\textbf{21 MB $\rightarrow$ 35 KB}); a \textbf{100-concurrent-request harness} exposed InnoDB deadlocks, driving a \textbf{deadlock-free redesign}.}
         \vspace{1pt}
         \resumeItem{Engineered a \textbf{multi-baseline screenshot comparison} subsystem --- designed the variation schema, \textbf{Redis-coordinated} parallel fan-out via \textbf{Go goroutines}, and deterministic best-match resolution wired through dashboard and public APIs.}
         \vspace{1pt}
         \resumeItem{Added \textbf{network logs} support in \textbf{KaneAI} real-device sessions by integrating a \textbf{MITM proxy binary} into the \textbf{HyperExecute VM} flow, capturing full HTTP traffic to power AI-driven test authoring and customer debugging.}
-      \resumeItemListEnd
-
-    \resumeSubheading
-      {TCG Digital}{May 2023 -- Jul 2023}
-      {SDE Intern}{Kolkata, India}
-      \vspace{-4pt}
-      \resumeItemListStart
-        \resumeItem{Built a web app that generates \textbf{source code and Dockerfiles} for CRUD applications from user-supplied specs using \textbf{React, Node.js, PostgreSQL}.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -134,31 +128,33 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
-      {\textbf{Bawarchi --- Household Food Agent on WhatsApp} $|$ \emph{TypeScript, MCP, OpenAI, WhatsApp, Postgres} $|$ \href{https://github.com/shrinish123/swagarchi}{Github}}{August 2026 -- Present}
+      {\textbf{Fivo --- Voice-First Finance Agent} $|$ \emph{Python, FastAPI, Postgres (pgvector), Celery, Bolna} $|$ \href{https://fivoai.netlify.app}{Live} $|$ \href{https://github.com/shrinish123/fivo}{Github}}{May 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Built for the \textbf{Swiggy Builders Club} against \textbf{production MCP}: an Instagram cooking reel becomes a \textbf{priced Instamart basket} --- recipe read from the caption, pantry subtracted, items priced concurrently --- plus \textbf{cook-vs-order arbitrage}. The model has \textbf{no tool that spends money}: placement sits behind a \textbf{single-use confirmation token}, not a prompt rule.}
-        \resumeItem{Shipped \textbf{two OSS packages} the program needs and Swiggy does not provide (a \textbf{mock} of the MCP servers, a \textbf{conformance harness} diffing it against production), surfacing \textbf{10 reproducible production bugs}. \textbf{566 tests}, deployed.}
+        \resumeItem{\textbf{Voice agent} that places scheduled calls in \textbf{6 Indian languages} and acts only through \textbf{FastAPI tool endpoints} (stage, read back, save on a spoken yes), with a per-call context brief, \textbf{webhooks} for transcripts and cost, and missed-call retries that back-date the next call.}
+        \resumeItem{\textbf{23-tool LLM agent} with model fallback on quota limits; speech goes \textbf{Whisper $\rightarrow$ LLM intent parse $\rightarrow$ confirm} before any write; \textbf{RAG on pgvector} for natural-language search; bill ingestion via text extraction with a \textbf{vision-model fallback}.}
+        \resumeItem{\textbf{Async FastAPI + SQLAlchemy 2} on Postgres (20 Alembic migrations), \textbf{Redis + Celery} jobs, S3 storage; Next.js web and \textbf{Expo} iOS/Android share \textbf{zod} schemas in a Turborepo monorepo; batched queries cut a dashboard \textbf{4.8 s $\rightarrow$ 0.8 s}.}
+        \resumeItem{\textbf{Features:} voice-set budgets with 80\% alerts, weekly review calls with goals and streaks, EMI and card dues with reminder calls that capture \textbf{promises to pay}, a consent-based \textbf{lender early-warning board} with risk flags, recurring transactions, cross-month budget spreading, PDF/Excel exports.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+    \resumeProjectHeading
+      {\textbf{flashdate --- Faster Drop-in for Python's dateparser} $|$ \emph{Python, GitHub Actions, PyPI} $|$ \href{https://pypi.org/project/flashdate/}{PyPI} $|$ \href{https://github.com/shrinish123/flashdate}{Github}}{November 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Drop-in replacement} for \textbf{dateparser} (45M downloads/month), \textbf{100--250$\times$ faster} on common date formats via profiled fast paths; \textbf{0 differences} from the original on \textbf{112M inputs} and its \textbf{25,000-test suite}, gated in CI.}
       \resumeItemListEnd
       \vspace{-13pt}
 
     \resumeProjectHeading
       {\textbf{Capia --- Autonomous Agentic Commerce} $|$ \emph{Python, FastAPI, Postgres, Next.js, MCP, WebAuthn} $|$ \href{https://capia-ai.netlify.app}{Live} $|$ \href{https://github.com/shrinish123/capia}{Github}}{August 2026}
       \resumeItemListStart
-        \resumeItem{\href{https://agentic-commerce.devfolio.co/projects?show_winners=true}{\textbf{\underline{Runner-up}}}, \textbf{Agentic Commerce Hackathon} (Senso track, \textbf{160+ submissions}). Natural language compiles to a \textbf{typed purchase rule}; a watcher polls live catalogues over \textbf{Shopify UCP} and buys unattended when conditions fire. Spend caps enforced by the \textbf{Visa network} through passkey-approved mandates rather than application code --- \textbf{no tool to raise a limit exists}. \textbf{286 tests}.}
+        \resumeItem{\href{https://agentic-commerce.devfolio.co/projects?show_winners=true}{\textbf{\underline{Runner-up}}}, \textbf{Agentic Commerce Hackathon} (\textbf{160+ submissions}): natural language compiles to a \textbf{typed purchase rule}; a watcher polls catalogues over \textbf{Shopify UCP} and buys unattended, with spend caps enforced by the \textbf{Visa network}, not app code. \textbf{286 tests}.}
       \resumeItemListEnd
       \vspace{-13pt}
 
     \resumeProjectHeading
-      {\textbf{AgentCI --- CI/CD \& Evals for AI Agents} $|$ \emph{Python, FastAPI, Kafka, ClickHouse, MCP} $|$ \href{https://github.com/shrinish123/agentci}{Github}}{July 2026 -- Present}
+      {\textbf{Bawarchi --- Household Food Agent on WhatsApp} $|$ \emph{TypeScript, MCP, OpenAI, Postgres} $|$ \href{https://github.com/shrinish123/swagarchi}{Github}}{August 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{\textbf{Regression testing for AI agents}: eval suites fan out across a model $\times$ parameter matrix, scored by a \textbf{two-stage LLM-as-judge}, landing as baseline diffs with \textbf{flakiness scoring} behind a pass/warn/fail \textbf{CI gate}. \textbf{FastAPI} control plane (REST, WebSocket, \textbf{MCP}), \textbf{Kafka} workers with DLQ, \textbf{Postgres} + \textbf{ClickHouse}.}
-      \resumeItemListEnd
-      \vspace{-13pt}
-
-    \resumeProjectHeading
-      {\textbf{Fivo --- Voice-First Finance Agent} $|$ \emph{Python, FastAPI, Postgres (pgvector), Redis, Celery, Docker} $|$ \href{https://github.com/shrinish123/fivo}{Github}}{May 2026 -- Present}
-      \resumeItemListStart
-        \resumeItem{Backend for a voice-first finance product: a \textbf{tool-calling voice agent} running account, transaction and budget operations from speech, over a \textbf{RAG pipeline} on \textbf{pgvector}. \textbf{Async FastAPI + SQLAlchemy 2}, Redis, Celery, Dockerized.}
+        \resumeItem{Built on Swiggy's \textbf{production MCP}: a cooking reel becomes a \textbf{priced Instamart basket}; ordering sits behind a \textbf{single-use confirmation token}, not a prompt rule. Shipped an MCP \textbf{mock + conformance harness} that surfaced \textbf{10 production bugs}.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -180,7 +176,7 @@
   \resumeItemListStart
     \resumeItem{\textbf{Languages:} Go, C++, Python, JavaScript/TypeScript, SQL}
     \vspace{-4pt}
-    \resumeItem{\textbf{Backend \& Infra:} Microservices, REST, gRPC, Kafka, Redis, MySQL, PostgreSQL, AWS (Lambda, S3), Docker, Kubernetes}
+    \resumeItem{\textbf{Backend \& Infra:} Microservices, REST, gRPC, Kafka, Redis, MySQL, Postgres, AWS (Lambda, S3), Docker, Kubernetes}
     \vspace{-4pt}
     \resumeItem{\textbf{Monitoring \& Tooling:} Datadog, Sumo Logic, New Relic, Git, GitHub Actions, CI/CD}
     \vspace{-4pt}

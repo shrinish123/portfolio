@@ -1,5 +1,5 @@
 import React, { useCallback } from "react";
-import { FiGithub, FiExternalLink } from "react-icons/fi";
+import { FiGithub, FiExternalLink, FiPackage } from "react-icons/fi";
 import { projects } from "../data/content";
 
 export default function Projects() {
@@ -78,6 +78,16 @@ export default function Projects() {
                       rel="noreferrer"
                     >
                       <FiGithub size={14} /> code
+                    </a>
+                  )}
+                  {p.links.pypi && (
+                    <a
+                      className="iconbtn"
+                      href={p.links.pypi}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <FiPackage size={14} /> pypi
                     </a>
                   )}
                   {p.links.demo && (

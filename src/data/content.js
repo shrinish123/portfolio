@@ -73,6 +73,27 @@ export const experience = [
 
 export const projects = [
   {
+    name: "flashdate",
+    blurb: "A faster drop-in for Python's dateparser",
+    period: "Nov 2026",
+    accent: "amber",
+    status: "shipped",
+    description:
+      "dateparser reads human-written dates in 205 languages and is downloaded about 45 million times a month, but one ISO date takes it hundreds of microseconds. flashdate keeps its API and its results, so switching is one line (import flashdate as dateparser), and reads the formats most data is written in a hundred times faster. Pure Python, on PyPI.",
+    highlights: [
+      "100–250× faster on common formats (ISO, numeric, month names in 7 languages), 8–11× on relative dates, 2–5× on most other shapes — measured on public GitHub Actions runners",
+      "Profiled fast paths, early language skipping by letters and words, prefix trees, bounded caches, and patterns compiled only when a language is first needed",
+      "The unmodified dateparser is the judge: 0 differences on 112 million inputs, including every date from year 1 to 9999, and on 836,052 results under 31 settings combinations",
+      "dateparser's own test suite (25,000+ tests) passes on Python 3.10 to 3.14; a release gate publishes to PyPI only when every check passes",
+      "Costs stated in the README: about 9 MB more memory with all 205 languages loaded, and two first-call cases still slower",
+    ],
+    stack: ["Python", "Profiling", "GitHub Actions", "PyPI"],
+    links: {
+      github: "https://github.com/shrinish123/flashdate",
+      pypi: "https://pypi.org/project/flashdate/",
+    },
+  },
+  {
     name: "Bawarchi",
     blurb: "A household food agent on WhatsApp",
     period: "Aug 2026 — Present",
